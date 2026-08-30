@@ -1,4 +1,4 @@
-# FinanceiroApi2
+# FinanceiroApi
 
 API de gestão financeira com processamento assíncrono de lançamentos por meio do padrão **Transactional Outbox**, consolidação diária de créditos e débitos e execução do processamento em background com **Hangfire**.
 
